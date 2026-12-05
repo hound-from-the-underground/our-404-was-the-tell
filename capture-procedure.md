@@ -27,7 +27,7 @@ curl -sS -D headers.txt -o body.bin \
 
 Do not follow redirects. One GET per capture. Save the request you sent, the response head and the body together, unedited.
 
-In this mode the archive re-emits the origin server's response headers with the prefix `x-archive-orig-`. That is what turns an archived page into a capture of the server.
+The archive re-emits the origin server's response headers with the prefix `x-archive-orig-` (it does so in normal replay too; what `id_` adds is the unmodified body). Together they turn an archived page into a capture of the server.
 
 ## 4. Classify every header
 
