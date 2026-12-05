@@ -1,0 +1,58 @@
+{
+  "id": "example-01",
+  "file": "examples/root-404-error-report.txt",
+  "whatThisIs": "Root-level not-found page of a SAP NetWeaver AS Java server (GET /robots.txt).",
+  "waybackTimestamp": "20190612153713",
+  "replayUrl": "https://web.archive.org/web/20190612153713id_/https://<donor-host>/robots.txt",
+  "donor": "placeholder only; the real hostname is held outside this repository",
+  "status": 404,
+  "responseBodyBytes": 1835,
+  "responseBodySha256": "<sha256 of the body exactly as received>",
+  "headers": {
+    "origin": [
+      "x-archive-orig-server",
+      "x-archive-orig-date",
+      "x-archive-orig-content-length",
+      "x-archive-orig-cache-control",
+      "x-archive-orig-pragma",
+      "x-archive-orig-expires",
+      "x-archive-orig-connection",
+      "x-archive-orig-sap-isc-etag"
+    ],
+    "archive": [
+      "Server",
+      "Date",
+      "Content-Type",
+      "Content-Length",
+      "Connection",
+      "cache-control",
+      "accept-ranges",
+      "memento-datetime",
+      "link",
+      "content-security-policy",
+      "x-archive-src",
+      "server-timing",
+      "x-app-server",
+      "x-ts",
+      "x-tr",
+      "set-cookie (the archive's own wb-p-SERVER)",
+      "Referrer-Policy",
+      "Permissions-Policy"
+    ],
+    "transit": [
+      "removed from the published example"
+    ],
+    "donorsOwnProxy": []
+  },
+  "proves": [
+    "The exact body of the root-level 404, including its message sentence and title.",
+    "That this response sets no cookie.",
+    "The server banner format, with two version numbers."
+  ],
+  "doesNotProve": [
+    "Header order or casing.",
+    "The origin's Content-Type (no x-archive-orig-content-type was returned).",
+    "Anything about paths that were not captured."
+  ],
+  "crossHostCheck": "A second capture of the same page from an unrelated host six years later has the same body hash, so the page is a product constant."
+}
